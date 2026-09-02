@@ -191,4 +191,10 @@
 
     <!-- Whether to select voice/data/sms preference without user confirmation -->
     <bool name="config_voice_data_sms_auto_fallback">true</bool>
+
+    <!-- Xiaomi Fast Charging support -->
+    <bool name="config_hasTurboPowerCharger">true</bool>
+    <string name="config_oemFastChargerStatusPath" translatable="false">/sys/class/qcom-battery/quick_charge_type</string>
+    <string name="config_oemFastChargerStatusPath2" translatable="false">/sys/class/qcom-battery/fastchg_mode</string>
+    <string name="config_oemFastChargerStatusValue" translatable="false">1,2,3,4</string>
 </resources>
