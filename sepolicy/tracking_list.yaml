@@ -10,3 +10,7 @@ non_coredomain_for_platform_apps:
     bug: 0
   - name: com.android.camera
     bug: 0
+  - apk: ViPER4AndroidFX.apk
+    bug: 0
+  - name: com.llsl.viper4android
+    bug: 0

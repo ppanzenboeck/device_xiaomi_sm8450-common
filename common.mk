@@ -507,7 +507,10 @@ PRODUCT_PACKAGES += \
     RemovePackages
 
 # Viper4Android
+ifneq ("$(wildcard packages/apps/ViPER4AndroidFX/config.mk)", "")
+$(warning Enabling Viper4Android audio effect.)
 $(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+endif
 
 # Overlays-derp
 DEVICE_PACKAGE_OVERLAYS += \

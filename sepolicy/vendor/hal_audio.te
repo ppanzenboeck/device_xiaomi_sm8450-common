@@ -3,3 +3,8 @@ allow hal_audio_default vendor_persist_audio_file:file rw_file_perms;
 unix_socket_connect(hal_audio_default, audio, hal_sensors_default)
 
 set_prop(hal_audio_default, vendor_audio_prop)
+
+# The HIDL effect factory loads the ViPER DSP library in-process and the
+# library registers the viper.control binder service on the system
+# servicemanager so the ViPER4Android app can drive it.
+allow hal_audio_default viper_control_service:service_manager add;
