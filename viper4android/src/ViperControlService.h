@@ -16,8 +16,8 @@
 // On sm8450-common (SM8150) the effect lives in the classic HIDL@7.0 audio HAL: the
 // AELI wrapper (src/ViPER4Android.cpp) calls EnsureStarted() when the library is
 // loaded by /vendor/bin/hw/android.hardware.audio.service and models each
-// live effect through the ViperEffectHandle bridge below. Device sepolicy
-// (sepolicy/public + sepolicy/vendor) labels viper.control and lets
+// live effect through the ViperEffectHandle bridge below. Platform sepolicy
+// (system/sepolicy, branch 17-viper) labels viper.control and lets
 // hal_audio_default add it while priv_app may find it.
 
 #pragma once
